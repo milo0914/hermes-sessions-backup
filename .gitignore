@@ -1,0 +1,50 @@
+# 敏感信息
+.env
+*.token
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# 虛擬環境
+venv/
+ENV/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# 操作系統
+.DS_Store
+Thumbs.db
+
+# 備份狀態（包含敏感信息）
+backup_state.json
+sessions/
+state.db
+
+# 日誌
+*.log
